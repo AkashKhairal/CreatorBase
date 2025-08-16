@@ -1,0 +1,22 @@
+Use the ShadCN MCP server to bring in necessary components to build 
+a SaaS landing page for a unified side-hustle management dashboard 
+called "CreatorBase"
+
+The design should remain fully fluid.
+
+Integrate a navbar with the CreatorBase logo on the left, a primary
+ nav in the middle with 5 links, and navbar CTA buttons on the right 
+ that say "Get Started" and "Login".
+Get Started should be emphasized with the primary color, Login
+ secondary.
+
+The hero section should span 100vh, and feature a large headline
+
+ that is aligned to the lower left corner of the page with plenty 
+ of white space from the browser edges.
+The headline should say “YOUR SIDE-HUSTLE HQ.”
+Include a CTA button that says “Start Building”.
+The background of this hero section should eventually include an
+ interactive animation (similar to the unicorn.audio example);
+  designate a div that sits behind everything for this purpose
+   and label it accordingly.
